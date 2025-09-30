@@ -11,6 +11,7 @@ There are two main types:
 Both types may be uncomfortable, although chronic sinusitis may have a greater impact on quality of life, and it may be associated with underlying health complications like allergies or structural factors within the nose.
 ### Key Symptoms of Sinusitis (NHS Guidance)
 The NHS highlights several hallmark symptoms that help distinguish sinusitis from an ordinary cold. These include:
+
 **1. Clogged or Stuffed Nose**
 Nasal congestion is generally one of the first signs a person will notice. The blockage makes it difficult to breathe through the nose, worsening mostly at night. 
 
