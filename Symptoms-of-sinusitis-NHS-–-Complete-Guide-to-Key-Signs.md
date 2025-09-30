@@ -1,4 +1,5 @@
-Sinusitis or sinus infection is another illness that is prevalent all over the world, and millions are infected by this illness on an annual basis. As noted by the National Health Service, this is a condition whereby air-filled pouches are behind your forehead, cheekbones, and nose, which are inflamed or infected. This inflammation invariably causes pain, pressure, stuffiness, and difficulty breathing through the nose. 
+Sinusitis or sinus infection is another illness that is prevalent all over the world, and millions are infected by this illness on an annual basis. As noted by the National Health Service, this is a condition whereby air-filled pouches are behind your forehead, cheekbones, and nose, which are inflamed or infected. This inflammation invariably causes pain, pressure, stuffiness, and difficulty breathing through the nose.
+
 Most sinus infections will occur for a short time in most people; however, in some cases, there may be a more chronic presentation that can affect lives. Since sinusitis may closely imitate other ailments, such as the common cold and allergies, understanding the specific symptoms of sinusitis recognized by the NHS would be helpful. Quickly spotting the symptoms will enable you to enjoy living with it without visiting the doctor. 
 Thus, most sinus infections will pass in days or a week or two, but some may be a little more permanent, interfering with the normal life of the individual. It usually occurs with some other illnesses, like colds and allergies, which indicates the need to learn what specific signs will be considered as sinusitis by the NHS guidelines. It enables early spotting of symptoms such that a person will live with the condition without having to visit a doctor.
 ## What exactly are the Symptoms of sinusitis NHS?
@@ -12,18 +13,25 @@ Both types may be uncomfortable, although chronic sinusitis may have a greater i
 The NHS highlights several hallmark symptoms that help distinguish sinusitis from an ordinary cold. These include:
 **1. Clogged or Stuffed Nose**
 Nasal congestion is generally one of the first signs a person will notice. The blockage makes it difficult to breathe through the nose, worsening mostly at night. 
+
 **2. Pressure and Pain in the Facial Region**
 Pain in and around the eyes, cheeks, or forehead is quite common. Some would describe it as a weighty or pressing sensation that tends to increase whenever the individual bends forward. 
+
 **3. Thick Nasal Discharge**
 Sinusitis produces thick yellow-green mucus rather than the thin, clear mucus associated with a common cold. This thick mucus can drain down either the throat or the nasal cavity, irritating it and causing a scratchy throat or cough. 
+
 **4. Decreased Smell and Taste**
 The loss of smell or taste of the food is frustrating but usually short-lived. It occurs when inflammatory changes block normal nasal function.
+
 **5. Headache**
 Sinusitis headache usually localizes in and around the forehead region, extending towards the back of the eyes, and is excruciatingly painful upon even slight movements.
+
 **6. Fever**
 Some degree of mild fever may be noticed, especially in cases of bacterial infection. The patient may also experience fatigue and malaise.
+
 **7. Bad Breath (Halitosis)**
 The buildup of mucus can lead to unpleasant breath, even with regular oral hygiene.
+
 ### Additional Symptoms Often Seen
 The NHS also notes that sinusitis can produce a variety of secondary symptoms. These may include:
 * Pain in the upper teeth or jaw
